@@ -1,0 +1,41 @@
+.container {
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(27, 25, 25);
+    border: 3px solid rgb(233, 67, 67);
+}
+
+.header {
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 3px solid rgb(233, 67, 67);
+}
+
+.btnBlock {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.h1 {
+    color: rgb(233, 67, 67);
+}
+
+.btn {
+    width: 97%;
+    height: 85%;
+    outline: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color:rgb(233, 67, 67);
+    border: 2px dashed rgb(233, 67, 67);
+    background-color: rgb(39, 29, 29);
+    cursor: pointer;
+}
